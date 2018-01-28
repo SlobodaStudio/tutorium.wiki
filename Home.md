@@ -1,4 +1,4 @@
 # Tutorium
 
-* [Git flow](Git-flow.md)
+* [Git flow](Git-flow)
 
